@@ -1,4 +1,4 @@
-"""Undervisited Radar — rank the next Roblox breakout.
+"""Undervisited Radar — rank the next Roblox breakout. 
 
 Model: ridge regression on the breakout indicator (0/1), fitted on all 12
 public practice snapshots (2,325 eligible games, 68 breakouts), L2 lam=1.0.
