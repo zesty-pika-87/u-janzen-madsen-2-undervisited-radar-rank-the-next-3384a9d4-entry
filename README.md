@@ -12,6 +12,6 @@ A Python 3.13 program that reads a snapshot of Roblox game records from `/input/
 
 ## Dev score
 
-84/100 on the 13 public examples (10 of 12 practice cases pass the 0.4 bar, all 3 dead weeks output an empty list, example ex1 picks g114 alone). Leave-one-case-out estimate: 72/96 practice points.
+84/100 on the 13 public examples (10 of 12 practice cases pass the 0.4 bar, all 3 dead weeks output an empty list, example ex1 picks g114 alone). Leave-one-case-out estimate: 72/96 practice points. Runtime: ~0.05 s per case, deterministic (two runs byte-identical).
 
 Built for [make.fun](https://make.fun/?ref=1aaz13gb).
