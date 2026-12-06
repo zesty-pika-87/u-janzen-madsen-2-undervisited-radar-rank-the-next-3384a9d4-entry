@@ -143,8 +143,10 @@ def rank_snapshot(snap):
 
 
 def main():
-    in_dir = os.environ.get("INPUT_DIR", "/input")
-    out_dir = os.environ.get("OUTPUT_DIR", "/output")
+    # The grader mounts the case at /input and /output (docker) or passes
+    # their stand-ins via MAKEFUN_INPUT_DIR / MAKEFUN_OUTPUT_DIR (process).
+    in_dir = os.environ.get("MAKEFUN_INPUT_DIR") or os.environ.get("INPUT_DIR", "/input")
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     names = sorted(fn for fn in os.listdir(in_dir) if fn.endswith(".in"))
     for fn in names:
